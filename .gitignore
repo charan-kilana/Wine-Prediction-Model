@@ -1,1 +1,6 @@
 data/wine_sample.csv
+.venv/
+.env/
+__pycache__/
+*.pyc
+.dvc/cache
